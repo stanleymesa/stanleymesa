@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/stanleymesa/stanleymesa/main/assets/hero-still.svg">
   <img src="assets/hero.svg" width="100%" alt="Stanley Mesa, in colorful letter tiles">
 </picture>
 
@@ -20,9 +20,9 @@ I'm an Android Engineer at Noak, where I work on the tablet app that clinics use
 ## In numbers
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/numbers-phone-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/numbers-still.svg">
-  <source media="(max-width: 600px)" srcset="assets/numbers-phone.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/stanleymesa/stanleymesa/main/assets/numbers-phone-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/stanleymesa/stanleymesa/main/assets/numbers-still.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/stanleymesa/stanleymesa/main/assets/numbers-phone.svg">
   <img src="assets/numbers.svg" width="100%" alt="99.9% crash-free on a school exam app, up from 80%. More than 1,300 schools on a QR attendance system. More than 10,000 people using Soapmate. 6 products on my component library.">
 </picture>
 
@@ -36,6 +36,6 @@ I'm an Android Engineer at Noak, where I work on the tablet app that clinics use
 Associate Android Developer by Google, 2022, and Android Developer Expert by Dicoding Indonesia, 2021.
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/strip-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/stanleymesa/stanleymesa/main/assets/strip-still.svg">
   <img src="assets/strip.svg" width="100%" alt="">
 </picture>
