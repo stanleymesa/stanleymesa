@@ -13,7 +13,7 @@ I'm an Android Engineer at Noak, where I work on the tablet app that clinics use
 
 ## Main project
 
-<a href="https://stanleymesa.web.app/#work"><img src="assets/ineke-cake.webp" width="100%" alt="Ineke Cake sales report on the web and on a phone, with a bar chart made of cakes"></a>
+<a href="https://stanleymesa.web.app/#work"><img src="assets/ineke-cake.webp" width="100%" alt="Ineke Cake sales report on the web and in the Android app, with a bar chart made of cakes"></a>
 
 **Ineke Cake** runs a cake shop from the inside: WhatsApp orders, sales reports, staff shifts and attendance. The business logic is written once in Kotlin, then shared by an Android app in Compose Multiplatform and a web app in React and TypeScript. The names and amounts on these screens are samples.
 
